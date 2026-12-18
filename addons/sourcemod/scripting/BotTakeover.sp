@@ -5,7 +5,7 @@
 #include <sdktools>
 #include <cstrike>
 
-#define PLUGIN_VERSION "1.0.0"
+#define PLUGIN_VERSION "1.0.1"
 #define CHAT_PREFIX "\x04[Takeover]\x01 "
 
 // CS:S observer modes that follow one player
